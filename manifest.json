@@ -1,0 +1,15 @@
+{
+  "name": "NYAKEH SolarGen CAD Studio",
+  "short_name": "SolarGen CAD",
+  "description": "Karim Solar Generator 3D Parametric Configurator — Karim Renewables",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#090d16",
+  "theme_color": "#f97316",
+  "orientation": "any",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

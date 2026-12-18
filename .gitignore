@@ -1,0 +1,20 @@
+# Firebase & security secrets
+.env
+.env.*
+*Owner_Key*.json
+*serviceAccount*.json
+firebase-debug.log
+firebase-messaging-sw.js
+
+# Local test CAD files & exports
+*_Karim_SolarGen_CAD.json
+*.bak
+*.tmp
+
+# Operating system & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.suo
+*.ntvs*
